@@ -19,3 +19,13 @@
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=gellert4&" alt="gellert4" /></p>
 
+
+## Napló
+
+<!-- NAPLO:START -->
+### 2026-12-09
+- autonomation: saját domain (47ndigital.hu) beolvasztása és domainváltás, űrlap tárgya 47N-re
+- autonomation: kapcsolatűrlap FormSubmit helyett Web3Forms-ra (HU+EN), CSP és n8n-szűrő frissítve
+- autonomation: „Munkáim” rész frissítése – MotoQueue-képernyőkép, Montana Vision a Sherlock helyett
+- autonomation: e-mail-aláírás logó (PNG)
+<!-- NAPLO:END -->
