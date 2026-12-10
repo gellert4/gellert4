@@ -23,6 +23,9 @@
 ## Napló
 
 <!-- NAPLO:START -->
+### 2026-12-10
+- Tervezés és tanulás, nincs publikus commit.
+
 ### 2026-12-09
 - autonomation: saját domain (47ndigital.hu) beolvasztása és domainváltás, űrlap tárgya 47N-re
 - autonomation: kapcsolatűrlap FormSubmit helyett Web3Forms-ra (HU+EN), CSP és n8n-szűrő frissítve
