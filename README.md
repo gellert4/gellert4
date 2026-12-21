@@ -23,6 +23,9 @@
 ## Napló
 
 <!-- NAPLO:START -->
+### 2026-12-21
+- Tervezés és tanulás, nincs publikus commit.
+
 ### 2026-12-20
 - Tervezés és tanulás, nincs publikus commit.
 
