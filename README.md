@@ -23,6 +23,9 @@
 ## Napló
 
 <!-- NAPLO:START -->
+### 2026-12-29
+- Tervezés és tanulás, nincs publikus commit.
+
 ### 2026-12-28
 - autonomation: új bemutatóoldal a János Apartmannak (Csopak)
 
@@ -62,8 +65,5 @@
 - autonomation: Abacus demó – hero-kontraszt és naptárszöveg finomítása
 
 ### 2026-12-16
-- Tervezés és tanulás, nincs publikus commit.
-
-### 2026-12-15
 - Tervezés és tanulás, nincs publikus commit.
 <!-- NAPLO:END -->
