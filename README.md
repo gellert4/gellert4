@@ -23,6 +23,9 @@
 ## Napló
 
 <!-- NAPLO:START -->
+### 2026-12-31
+- Tervezés és tanulás, nincs publikus commit.
+
 ### 2026-12-30
 - Tervezés és tanulás, nincs publikus commit.
 
@@ -61,9 +64,4 @@
 
 ### 2026-12-18
 - Tervezés és tanulás, nincs publikus commit.
-
-### 2026-12-17
-- autonomation: új bemutatóoldal az Abacus Vendégháznak (Csopak)
-- autonomation: Abacus demó – évszakváltó, „Egy nap” idővonal, animációk, mobilgomb, naptárbekötés
-- autonomation: Abacus demó – hero-kontraszt és naptárszöveg finomítása
 <!-- NAPLO:END -->
